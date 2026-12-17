@@ -1,0 +1,6 @@
+screenshots/
+options-evidence.html
+.env*
+!.env.example
+Thumbs.db
+desktop.ini
